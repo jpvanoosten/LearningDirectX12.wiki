@@ -30,5 +30,6 @@ I created a few examples to help new users get started with the DX12Lib.
 
 This is the "Hello World" example for DX12Lib. It's the minimal example I could think of that shows how to get started using DX12Lib.
 
+![Clear Screen Sample.](https://github.com/jpvanoosten/LearningDirectX12/blob/main/Docs/Images/01-ClearScreen.png?raw=true)
 
 
