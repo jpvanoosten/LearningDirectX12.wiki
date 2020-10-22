@@ -24,12 +24,32 @@ This project uses several 3rd party open source libraries:
 
 ## Samples
 
-I created a few examples to help new users get started with the DX12Lib.
+I created a few examples to help new users get started with DX12Lib.
 
 ### 01-ClearScreen
 
 This is the "Hello World" example for DX12Lib. It's the minimal example I could think of that shows how to get started using DX12Lib.
 
 ![Clear Screen Sample.](https://github.com/jpvanoosten/LearningDirectX12/blob/main/Docs/Images/01-ClearScreen.png?raw=true)
+
+### 02-Cube
+
+This example shows how to load index and vertex geometry and setup root signatures, and pipeline state objects. It also shows how to use a constant buffer to rotate the cube and position the camera.
+
+![Cube Sample.](https://github.com/jpvanoosten/LearningDirectX12/blob/main/Docs/Images/02-Cube.png?raw=true)
+ 
+### 03-Textures
+
+This example shows how to work with textures and renders a more complex scene with multiple textured and untextured geometry. It also provides a pixel shader that uses the standard Phong shading model for point, and spot lights.
+
+It also shows how to work with multi-sample render targets to perform Multi-Sample Anti-Aliasing (MSAA).
+
+![Textures Sample.](https://github.com/jpvanoosten/LearningDirectX12/blob/main/Docs/Images/03-Textures.png?raw=true)
+
+### 04-HDR
+
+This example loads an High-Dynamic Range (HDR) panorama and converts it into a cubemap to be used as a skybox in the scene. This examples uses an HDR render target and performs Tonemapping on the HDR render target to display the HDR image on screen (using an SDR swap-chain).
+
+![HDR Sample.](https://github.com/jpvanoosten/LearningDirectX12/blob/main/Docs/Images/04-HDR.png?raw=true)
 
 
