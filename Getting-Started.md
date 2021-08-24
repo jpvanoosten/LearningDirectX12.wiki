@@ -6,6 +6,7 @@ This project uses [CMake] to configure the project. There is a script in the roo
 
 The script uses a [CMake] executable that is provided with the repository (in the [Tools] folder) so you don't need to download CMake seperatly. It also uses [vswhere] to locate the latest version of the Visual Studio IDE that is installed on your system. It will work with the following versions of Visual Studio:
 
+* Visual Studio 17 2022
 * Visual Studio 16 2019
 * Visual Studio 15 2017
 * Visual Studio 14 2015
